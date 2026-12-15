@@ -4,269 +4,257 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jholman Diaz · Data Engineer</title>
-  <meta name="description" content="Jholman Diaz, Data Engineer en Bogotá, Colombia. Google Cloud, BigQuery, Dataform, Python, SQL y agentes de IA. Disponible para trabajo remoto.">
+  <meta name="description" content="Jholman Diaz, Data Engineer en Bogotá, Colombia. BigQuery, Dataform, Python, SQL y agentes de IA. Disponible para trabajo remoto.">
   <meta property="og:title" content="Jholman Diaz · Data Engineer">
-  <meta property="og:description" content="Google Cloud · BigQuery · Dataform · Python · SQL · AI agents">
+  <meta property="og:description" content="BigQuery · Dataform · Python · SQL · AI agents">
   <meta property="og:image" content="img/jholman.jpg">
   <link rel="icon" href="img/jholman.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
-      var l = localStorage.getItem('lang'), t = localStorage.getItem('theme');
-      if (l) document.documentElement.setAttribute('data-lang', l), document.documentElement.lang = l;
+      var d = document.documentElement, l, t;
+      try { l = localStorage.getItem('lang'); t = localStorage.getItem('theme'); } catch (e) {}
+      if (l) { d.setAttribute('data-lang', l); d.lang = l; }
       if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      document.documentElement.setAttribute('data-theme', t);
+      d.setAttribute('data-theme', t);
     })();
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </head>
 <body>
-  <a class="skip" href="#experiencia"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
+  <a class="skip" href="#trayectoria"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
 
-  <header class="topbar">
-    <a href="#inicio" class="logo" aria-label="Inicio">JD<span>.</span></a>
-    <nav aria-label="Secciones">
-      <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
-      <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
-      <a href="#habilidades"><span lang="es">Habilidades</span><span lang="en">Skills</span></a>
-      <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
-    </nav>
-    <div class="actions">
-      <a class="btn btn-sm cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener"><span lang="es">Ver CV</span><span lang="en">Resume</span></a>
-      <div class="lang-switch" role="group" aria-label="Idioma / Language">
-        <button data-set-lang="es">ES</button><button data-set-lang="en">EN</button>
+  <!-- ============ HERO (banda oscura con la foto) ============ -->
+  <header class="hero" id="inicio">
+    <div class="bar">
+      <a href="#inicio" class="brand">jholman<span>.diaz</span></a>
+      <nav aria-label="Secciones">
+        <a href="#trayectoria"><span lang="es">Trayectoria</span><span lang="en">Journey</span></a>
+        <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="tools">
+        <div class="seg" role="group" aria-label="Idioma / Language"><button data-set-lang="es">ES</button><button data-set-lang="en">EN</button></div>
+        <button class="round" id="theme" aria-label="Tema claro u oscuro / Light or dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        </button>
       </div>
-      <button class="icon-btn" id="theme-toggle" aria-label="Cambiar tema / Toggle theme">
-        <svg class="sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
-        <svg class="moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
-      </button>
     </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hello"><span lang="es">Hola, soy Jholman.</span><span lang="en">Hi, I'm Jholman.</span></p>
+        <h1>
+          <span lang="es">Convierto datos desordenados en <em>respuestas confiables</em>.</span>
+          <span lang="en">I turn messy data into <em>answers you can trust</em>.</span>
+        </h1>
+        <p class="sub">
+          <span lang="es">Data Engineer en Bogotá. Construyo pipelines en BigQuery y Dataform, y agentes de IA que responden preguntas de negocio en lenguaje natural.</span>
+          <span lang="en">Data Engineer based in Bogotá. I build BigQuery and Dataform pipelines, and AI agents that answer business questions in plain language.</span>
+        </p>
+
+        <!-- consola: la consulta "se ejecuta" al cargar -->
+        <div class="console" aria-label="Consulta de ejemplo / Sample query">
+          <div class="console-top"><i></i><i></i><i></i><span>talent.sql</span><button class="run" id="run" type="button">▶ <span lang="es">Ejecutar</span><span lang="en">Run</span></button></div>
+          <pre class="sql"><code><b>SELECT</b> name, role, superpower
+<b>FROM</b>   `latam.data_engineers`
+<b>WHERE</b>  remote = <u>TRUE</u> <b>AND</b> stack <b>LIKE</b> <s>'%BigQuery%'</s>
+<b>LIMIT</b>  1;</code></pre>
+          <div class="result" id="result" aria-live="polite">
+            <div class="row head"><span>name</span><span>role</span><span>superpower</span></div>
+            <div class="row"><span>Jholman Diaz</span><span>Data Engineer</span><span lang="es">pipelines + agentes de IA</span><span lang="en">pipelines + AI agents</span></div>
+            <p class="meta"><span lang="es">1 fila · 0.42 s · 0 bytes facturados</span><span lang="en">1 row · 0.42 s · 0 bytes billed</span></p>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn btn-hot cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener"><span lang="es">Descargar CV</span><span lang="en">Download resume</span></a>
+          <a class="btn btn-line" href="mailto:jholman.data@gmail.com"><span lang="es">Hablemos</span><span lang="en">Let's talk</span></a>
+        </div>
+        <p class="avail"><span class="pulse"></span><span lang="es">Disponible para roles remotos con equipos de EE. UU. e internacionales</span><span lang="en">Available for remote roles with U.S. and international teams</span></p>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/jholman.jpg" alt="Jholman Diaz" width="640" height="640">
+        <figcaption>
+          <b>Jholman Diaz</b>
+          <span>Data Engineer · Bogotá, CO</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <ul class="ticker" aria-label="Impacto / Impact">
+      <li><strong>80%</strong><span lang="es">menos análisis manual de comentarios</span><span lang="en">less manual comment analysis</span></li>
+      <li><strong>2</strong><span lang="es">agentes de IA sobre BigQuery</span><span lang="en">AI agents on BigQuery</span></li>
+      <li><strong>3+</strong><span lang="es">años trabajando con datos</span><span lang="en">years working with data</span></li>
+      <li><strong>~3</strong><span lang="es">años remoto para EE. UU.</span><span lang="en">years remote for the U.S.</span></li>
+    </ul>
   </header>
 
-  <main id="inicio">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow mono">Jholman Diaz</p>
-        <h1><span lang="es">Ingeniero de Datos</span><span lang="en">Data Engineer</span></h1>
-        <p class="roles mono" aria-live="polite"><span class="role-rotator"></span><span class="caret">_</span></p>
-        <p class="lead">
-          <span lang="es">Construyo pipelines en Google Cloud y agentes de IA que convierten datos dispersos en información confiable, para que los equipos dejen de revisar reportes y empiecen a confiar en sus datos.</span>
-          <span lang="en">I build Google Cloud pipelines and AI agents that turn scattered data into reliable information, so teams stop double-checking reports and start trusting their data.</span>
-        </p>
-        <div class="cta">
-          <a class="btn cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener"><span lang="es">Ver CV</span><span lang="en">View resume</span></a>
-          <a class="btn btn-ghost" href="mailto:jholman.data@gmail.com"><span lang="es">Escríbeme</span><span lang="en">Get in touch</span></a>
-        </div>
-        <p class="location">
-          <span class="dot"></span>
-          <span lang="es">Bogotá, Colombia · Disponible para trabajo remoto con equipos de EE. UU. e internacionales</span>
-          <span lang="en">Bogotá, Colombia · Open to remote roles with U.S. and international teams</span>
-        </p>
+  <main>
+    <!-- ============ TRAYECTORIA COMO GRAFO DE LINAJE ============ -->
+    <section class="sec" id="trayectoria">
+      <div class="sec-head">
+        <h2><span lang="es">Mi trayectoria, como un grafo de dependencias</span><span lang="en">My journey, as a dependency graph</span></h2>
+        <p><span lang="es">Igual que en Dataform: cada nodo depende del anterior. Toca uno para ver qué construí ahí.</span><span lang="en">Just like in Dataform: each node depends on the one before. Tap one to see what I built there.</span></p>
       </div>
-      <div class="hero-photo">
-        <img src="img/jholman.jpg" alt="Foto de Jholman Diaz" width="240" height="240">
+
+      <div class="dag" role="tablist" aria-label="Trayectoria / Journey">
+        <button class="node" role="tab" data-node="uni" aria-selected="false"><small>declaration</small><b><span lang="es">Ingeniería de Sistemas</span><span lang="en">Systems Engineering</span></b><span class="when">2022 – 2026</span></button>
+        <span class="edge" aria-hidden="true"></span>
+        <button class="node" role="tab" data-node="exl" aria-selected="false"><small>incremental</small><b>EXL</b><span class="when">2022 – 2025</span></button>
+        <span class="edge" aria-hidden="true"></span>
+        <button class="node" role="tab" data-node="wpp" aria-selected="true"><small>table</small><b>WPP Media</b><span class="when"><span lang="es">2026 – hoy</span><span lang="en">2026 – now</span></span></button>
+        <span class="edge dashed" aria-hidden="true"></span>
+        <button class="node next" role="tab" data-node="next" aria-selected="false"><small>assertion</small><b><span lang="es">Tu equipo</span><span lang="en">Your team</span></b><span class="when"><span lang="es">próximo</span><span lang="en">next</span></span></button>
+      </div>
+
+      <div class="panel" role="tabpanel" aria-live="polite">
+        <!-- WPP -->
+        <article data-panel="wpp">
+          <header>
+            <h3><span lang="es">Practicante de Business Intelligence · Ingeniería de Datos e IA</span><span lang="en">Business Intelligence Intern · Data Engineering &amp; AI</span></h3>
+            <p>WPP Media · Bogotá · <span lang="es">jul 2026 – presente</span><span lang="en">Jul 2026 – present</span></p>
+          </header>
+          <p class="big"><strong>80%</strong> <span lang="es">menos trabajo manual analizando comentarios, con un agente de IA de análisis de sentimiento para social listening.</span><span lang="en">less manual work analyzing comments, with an AI sentiment-analysis agent for social listening.</span></p>
+          <ul lang="es">
+            <li>Agente analítico con Python, FastAPI y BigQuery: un LLM interpreta la pregunta, BigQuery hace los cálculos y cada respuesta trae su evidencia.</li>
+            <li>SQL en BigQuery sobre grandes datasets publicitarios, validando estructuras, métricas y filtros antes de que lleguen a los reportes.</li>
+            <li>Servicios en Python integrados con Microsoft Power Apps y auditoría de rendimiento de Power BI con planes de consulta DAX.</li>
+          </ul>
+          <ul lang="en">
+            <li>Analytics agent with Python, FastAPI and BigQuery: an LLM interprets the question, BigQuery does the math and every answer comes with evidence.</li>
+            <li>BigQuery SQL over large advertising datasets, validating structures, metrics and filters before they reach reporting.</li>
+            <li>Python services integrated with Microsoft Power Apps, and Power BI performance audits with DAX query plans.</li>
+          </ul>
+          <p class="chips"><span>BigQuery</span><span>Python</span><span>FastAPI</span><span>LLM agents</span><span>NLP</span><span>Power BI</span></p>
+        </article>
+        <!-- EXL -->
+        <article data-panel="exl" hidden>
+          <header>
+            <h3><span lang="es">Analista de Workforce Management</span><span lang="en">Workforce Management Analyst</span></h3>
+            <p>EXL · <span lang="es">remoto, cliente de salud de EE. UU. · dic 2022 – oct 2025</span><span lang="en">remote, U.S. healthcare client · Dec 2022 – Oct 2025</span></p>
+          </header>
+          <p class="big"><span lang="es">Flujos en <strong>Dataform</strong> sobre BigQuery que convirtieron datos de llamadas, chats y tickets en tablas confiables para el liderazgo en EE. UU.</span><span lang="en"><strong>Dataform</strong> workflows on BigQuery that turned call, chat and ticket data into reliable tables for U.S. leadership.</span></p>
+          <ul lang="es">
+            <li>Modelos de pronóstico y capacidad (tendencia, estacionalidad, drivers de carga) para un contact center bilingüe con SLA estrictos.</li>
+            <li>Reportes recurrentes automatizados y estandarizados con SQL, Dataform y Power BI.</li>
+            <li>Tableros de KPI en tiempo real e históricos (AHT, SLA, adherencia, ocupación, CSAT) en Power BI, Looker y Tableau.</li>
+          </ul>
+          <ul lang="en">
+            <li>Forecasting and capacity models (trend, seasonality, workload drivers) for a bilingual contact center with strict SLAs.</li>
+            <li>Recurring reports automated and standardized with SQL, Dataform and Power BI.</li>
+            <li>Real-time and historical KPI dashboards (AHT, SLA, adherence, occupancy, CSAT) in Power BI, Looker and Tableau.</li>
+          </ul>
+          <p class="chips"><span>Dataform</span><span>BigQuery</span><span>SQL</span><span>Python</span><span>Power BI</span><span>Looker</span></p>
+        </article>
+        <!-- UNI -->
+        <article data-panel="uni" hidden>
+          <header>
+            <h3><span lang="es">Ingeniería de Sistemas</span><span lang="en">Systems Engineering</span></h3>
+            <p>Fundación Universitaria Konrad Lorenz · <span lang="es">culminado dic 2026</span><span lang="en">completed Dec 2026</span></p>
+          </header>
+          <p class="big"><span lang="es">Tesis de machine learning sobre el riesgo de siniestralidad vial en Bogotá, con datos de 2018 a 2024.</span><span lang="en">Machine learning thesis on road-crash risk in Bogotá, using data from 2018 to 2024.</span></p>
+          <ul lang="es">
+            <li>Formación en inteligencia artificial, machine learning, bases de datos relacionales y modelado de datos.</li>
+            <li>DataCamp: SQL Associate, LLMOps, LangChain, embeddings, MCP, Hugging Face y OpenAI API.</li>
+            <li>Español nativo · inglés B2.</li>
+          </ul>
+          <ul lang="en">
+            <li>Coursework in artificial intelligence, machine learning, relational databases and data modeling.</li>
+            <li>DataCamp: SQL Associate, LLMOps, LangChain, embeddings, MCP, Hugging Face and the OpenAI API.</li>
+            <li>Spanish (native) · English (B2).</li>
+          </ul>
+          <p class="chips"><span>Machine Learning</span><span>SQL</span><span>LangChain</span><span>MCP</span></p>
+        </article>
+        <!-- NEXT -->
+        <article data-panel="next" hidden>
+          <header>
+            <h3><span lang="es">El siguiente nodo: tu equipo</span><span lang="en">The next node: your team</span></h3>
+            <p><span lang="es">Data Engineer o Analytics Engineer · remoto</span><span lang="en">Data Engineer or Analytics Engineer · remote</span></p>
+          </header>
+          <p class="big"><span lang="es">Busco un equipo donde la calidad de los datos importe tanto como la velocidad, y donde pueda construir pipelines y productos de datos que la gente realmente use.</span><span lang="en">I'm looking for a team where data quality matters as much as speed, and where I can build pipelines and data products people actually use.</span></p>
+          <p class="chips"><a class="btn btn-hot cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener"><span lang="es">Ver mi CV</span><span lang="en">See my resume</span></a></p>
+        </article>
       </div>
     </section>
 
-    <!-- IMPACT -->
-    <section class="stats" aria-label="Impacto">
-      <div class="stat"><strong data-count="80">80</strong><b>%</b><span lang="es">menos análisis manual de comentarios con un agente de IA</span><span lang="en">less manual comment analysis with an AI agent</span></div>
-      <div class="stat"><strong>2</strong><span lang="es">agentes de IA construidos sobre BigQuery y LLMs</span><span lang="en">AI agents built on BigQuery and LLMs</span></div>
-      <div class="stat"><strong>3</strong><b>+</b><span lang="es">años trabajando con datos</span><span lang="en">years working with data</span></div>
-      <div class="stat"><strong>~3</strong><span lang="es">años en remoto con un cliente de salud de EE. UU.</span><span lang="en">years remote for a U.S. healthcare client</span></div>
-    </section>
-
-    <!-- PIPELINE -->
-    <section class="pipeline card" aria-labelledby="pipe-title">
-      <div class="pipe-head">
-        <h2 id="pipe-title"><span lang="es">Cómo trabajo un dato, de la fuente a la decisión</span><span lang="en">How I move data, from source to decision</span></h2>
-        <p class="muted"><span lang="es">Toca una etapa para ver qué hago en ella.</span><span lang="en">Tap a stage to see what I do there.</span></p>
+    <!-- ============ PROYECTOS (tarjetas tipo esquema de tabla) ============ -->
+    <section class="sec" id="proyectos">
+      <div class="sec-head">
+        <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+        <p><span lang="es">Cada proyecto, descrito como lo haría una tabla: qué resuelve y con qué está construido.</span><span lang="en">Each project, described like a table: what it solves and what it's built with.</span></p>
       </div>
-      <ol class="stages" role="tablist">
-        <li><button role="tab" data-stage="0" aria-selected="true"><i>01</i><b><span lang="es">Fuentes</span><span lang="en">Sources</span></b><small>APIs · CSV · Social listening</small></button></li>
-        <li><button role="tab" data-stage="1"><i>02</i><b><span lang="es">Ingesta</span><span lang="en">Ingestion</span></b><small>Python · FastAPI</small></button></li>
-        <li><button role="tab" data-stage="2"><i>03</i><b><span lang="es">Transformación</span><span lang="en">Transform</span></b><small>Dataform · SQLX</small></button></li>
-        <li><button role="tab" data-stage="3"><i>04</i><b><span lang="es">Almacén</span><span lang="en">Warehouse</span></b><small>BigQuery</small></button></li>
-        <li><button role="tab" data-stage="4"><i>05</i><b><span lang="es">Calidad</span><span lang="en">Quality</span></b><small>Assertions · SQL</small></button></li>
-        <li><button role="tab" data-stage="5"><i>06</i><b><span lang="es">Consumo</span><span lang="en">Delivery</span></b><small>BI · AI agents</small></button></li>
-      </ol>
-      <div class="stage-detail" role="tabpanel" aria-live="polite">
-        <div data-detail="0">
-          <h3><span lang="es">Fuentes</span><span lang="en">Sources</span></h3>
-          <p lang="es">Trabajo con datos de APIs, archivos CSV, bases relacionales y comentarios de redes sociales (social listening). Antes de mover nada, entiendo qué significa cada campo para el negocio.</p>
-          <p lang="en">I work with data from APIs, CSV files, relational databases and social media comments (social listening). Before moving anything, I make sure I understand what each field means for the business.</p>
-        </div>
-        <div data-detail="1" hidden>
-          <h3><span lang="es">Ingesta</span><span lang="en">Ingestion</span></h3>
-          <p lang="es">Escribo servicios en Python y APIs con FastAPI que traen y exponen los datos, e integro esos servicios con herramientas como Microsoft Power Apps.</p>
-          <p lang="en">I write Python services and FastAPI endpoints that bring data in and expose it, and integrate those services with tools like Microsoft Power Apps.</p>
-        </div>
-        <div data-detail="2" hidden>
-          <h3><span lang="es">Transformación</span><span lang="en">Transformation</span></h3>
-          <p lang="es">Construyo flujos en Dataform (SQLX) sobre BigQuery con tablas incrementales y vistas, para que los datos lleguen modelados y listos para analizar.</p>
-          <p lang="en">I build Dataform (SQLX) workflows on BigQuery with incremental tables and views, so data arrives modeled and ready for analysis.</p>
-        </div>
-        <div data-detail="3" hidden>
-          <h3><span lang="es">Almacén</span><span lang="en">Warehouse</span></h3>
-          <p lang="es">BigQuery es mi base: consultas sobre grandes datasets publicitarios, modelado de datos y control de costos por bytes procesados.</p>
-          <p lang="en">BigQuery is my home base: queries over large advertising datasets, data modeling and cost control by bytes processed.</p>
-        </div>
-        <div data-detail="4" hidden>
-          <h3><span lang="es">Calidad</span><span lang="en">Quality</span></h3>
-          <p lang="es">Un pipeline que corre no es lo mismo que un pipeline confiable. Valido estructuras, métricas de negocio y filtros, y uso assertions para detectar inconsistencias antes de que lleguen a un reporte.</p>
-          <p lang="en">A pipeline that runs is not the same as a pipeline you can trust. I validate structures, business metrics and filters, and use assertions to catch inconsistencies before they reach a report.</p>
-        </div>
-        <div data-detail="5" hidden>
-          <h3><span lang="es">Consumo</span><span lang="en">Delivery</span></h3>
-          <p lang="es">Entrego los datos donde se usan: tableros en Power BI y Looker, y agentes de IA que responden preguntas de negocio en lenguaje natural.</p>
-          <p lang="en">I deliver data where it gets used: Power BI and Looker dashboards, and AI agents that answer business questions in plain language.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PERFIL -->
-    <section class="section" id="perfil">
-      <h2 class="section-title"><span lang="es">Perfil</span><span lang="en">About</span></h2>
-      <p class="prose" lang="es">Ingeniero de Datos con formación en Ingeniería de Sistemas y más de 3 años trabajando con datos. Hoy, en <strong>WPP Media</strong>, trabajo sobre Google BigQuery y desarrollé dos agentes de IA en Python. Antes, en <strong>EXL</strong>, trabajé casi tres años en remoto para un cliente de salud de EE. UU., construyendo flujos en Dataform, modelos de pronóstico y reportes automatizados. Me enfoco en calidad de datos, pipelines confiables y productos de datos que la gente realmente usa.</p>
-      <p class="prose" lang="en">Data Engineer with a Systems Engineering background and 3+ years working with data. Today at <strong>WPP Media</strong> I work on Google BigQuery and have built two AI agents in Python. Before that, at <strong>EXL</strong>, I spent almost three years working remotely for a U.S. healthcare client, building Dataform workflows, forecasting models and automated reporting. I focus on data quality, reliable pipelines and data products people actually use.</p>
-    </section>
-
-    <!-- EXPERIENCIA -->
-    <section class="section" id="experiencia">
-      <h2 class="section-title"><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
-      <ol class="timeline">
-        <li class="job">
-          <p class="when mono"><span lang="es">Jul 2026 – Presente</span><span lang="en">Jul 2026 – Present</span></p>
-          <div>
-            <h3><span lang="es">Practicante de Business Intelligence (Ingeniería de Datos e IA)</span><span lang="en">Business Intelligence Intern (Data Engineering &amp; AI)</span> <em>@ WPP Media</em></h3>
-            <p class="where"><span lang="es">Bogotá, Colombia · Híbrido</span><span lang="en">Bogotá, Colombia · Hybrid</span></p>
-            <p class="impact"><span lang="es">80 % menos trabajo manual analizando comentarios</span><span lang="en">80% less manual work analyzing comments</span></p>
-            <details>
-              <summary><span lang="es">Logros y tecnologías</span><span lang="en">Achievements &amp; stack</span></summary>
-              <ul lang="es">
-                <li>Desarrollé un <strong>agente de IA de análisis de sentimiento para social listening</strong> que clasifica automáticamente comentarios sobre marcas y resume los hallazgos clave.</li>
-                <li>Desarrollé un <strong>agente analítico</strong> con Python, FastAPI y BigQuery que responde en lenguaje natural sobre inversión publicitaria: un LLM interpreta la pregunta y los cálculos se delegan a BigQuery, con validación de argumentos y evidencia en cada respuesta.</li>
-                <li>Escribo y valido SQL en BigQuery sobre grandes datasets publicitarios para detectar inconsistencias antes de que lleguen a los reportes.</li>
-                <li>Integré servicios en Python con Microsoft Power Apps y audité el rendimiento de Power BI con planes de consulta DAX y Server Timings.</li>
-              </ul>
-              <ul lang="en">
-                <li>Built an <strong>AI sentiment-analysis agent for social listening</strong> that automatically classifies brand comments and surfaces key insights.</li>
-                <li>Built an <strong>analytics agent</strong> with Python, FastAPI and BigQuery that answers advertising investment questions in plain language: an LLM interprets the question and calculations are delegated to BigQuery, with argument validation and evidence in every answer.</li>
-                <li>Write and validate BigQuery SQL over large advertising datasets to catch inconsistencies before they reach reporting.</li>
-                <li>Integrated Python services with Microsoft Power Apps and audited Power BI performance with DAX query plans and Server Timings.</li>
-              </ul>
-              <p class="tags"><span>Python</span><span>SQL</span><span>BigQuery</span><span>GCP</span><span>FastAPI</span><span>LLM agents</span><span>NLP</span><span>Power BI</span><span>Power Apps</span></p>
-            </details>
-          </div>
-        </li>
-        <li class="job">
-          <p class="when mono"><span lang="es">Dic 2022 – Oct 2025</span><span lang="en">Dec 2022 – Oct 2025</span></p>
-          <div>
-            <h3><span lang="es">Analista de Workforce Management</span><span lang="en">Workforce Management Analyst</span> <em>@ EXL</em></h3>
-            <p class="where"><span lang="es">Remoto · cliente de salud de EE. UU.</span><span lang="en">Remote · U.S. healthcare client</span></p>
-            <p class="impact"><span lang="es">Flujos en Dataform y reportes automatizados para el liderazgo en EE. UU.</span><span lang="en">Dataform workflows and automated reporting for U.S. leadership</span></p>
-            <details>
-              <summary><span lang="es">Logros y tecnologías</span><span lang="en">Achievements &amp; stack</span></summary>
-              <ul lang="es">
-                <li>Construí y mantuve <strong>flujos en Dataform</strong> (SQLX) sobre BigQuery para transformar y modelar datos de llamadas, chats y tickets en tablas confiables y listas para análisis.</li>
-                <li>Construí modelos de pronóstico y capacidad (tendencia, estacionalidad, drivers de carga) para un contact center bilingüe con SLA estrictos, mejorando la precisión del pronóstico.</li>
-                <li>Automaticé y estandaricé reportes recurrentes con SQL, Dataform y Power BI, reduciendo trabajo manual.</li>
-                <li>Entregué tableros de KPI en tiempo real e históricos (AHT, SLA, adherencia, ocupación, CSAT) en Power BI, Looker y Tableau.</li>
-              </ul>
-              <ul lang="en">
-                <li>Built and maintained <strong>Dataform workflows</strong> (SQLX) on BigQuery to transform and model call, chat and ticket data into reliable, analysis-ready tables.</li>
-                <li>Built forecasting and capacity models (trend, seasonality, workload drivers) for a bilingual contact center with strict SLAs, improving forecast accuracy.</li>
-                <li>Automated and standardized recurring reporting with SQL, Dataform and Power BI, reducing manual work.</li>
-                <li>Delivered real-time and historical KPI dashboards (AHT, SLA, adherence, occupancy, CSAT) in Power BI, Looker and Tableau.</li>
-              </ul>
-              <p class="tags"><span>Dataform</span><span>BigQuery</span><span>SQL</span><span>Python</span><span>Power BI</span><span>Looker</span><span>Tableau</span></p>
-            </details>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- PROYECTOS -->
-    <section class="section" id="proyectos">
-      <h2 class="section-title"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
-      <div class="projects">
-        <article class="project card">
-          <p class="kicker mono"><span lang="es">Tesis · Machine Learning</span><span lang="en">Thesis · Machine Learning</span></p>
+      <div class="grid-proj">
+        <a class="proj feature" href="https://github.com/camilo20262/Siniestralidad-Vial" target="_blank" rel="noopener">
+          <code>thesis.road_crash_risk</code>
           <h3><span lang="es">Siniestralidad vial con víctimas en Bogotá</span><span lang="en">Road crashes with victims in Bogotá</span></h3>
-          <p lang="es">Modelo de machine learning que prioriza combinaciones de localidad, franja horaria y fecha con mayor riesgo de siniestros con heridos o fallecidos (2018–2024), siguiendo CRISP-DM, con evaluación por localidad y franja y un dashboard.</p>
-          <p lang="en">Machine learning model that ranks combinations of district, time slot and date by risk of crashes with injuries or deaths (2018–2024), following CRISP-DM, with per-district and per-time-slot evaluation and a dashboard.</p>
-          <p class="tags"><span>Python</span><span>scikit-learn</span><span>Random Forest</span><span>CRISP-DM</span></p>
-          <a class="link" href="https://github.com/camilo20262/Siniestralidad-Vial" target="_blank" rel="noopener"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> →</a>
-        </article>
-        <article class="project card">
-          <p class="kicker mono">RAG · LLM</p>
+          <p lang="es">Modelo que prioriza combinaciones de localidad, franja horaria y fecha con mayor riesgo de siniestros con heridos o fallecidos (2018–2024), con metodología CRISP-DM, evaluación por localidad y franja, y un dashboard.</p>
+          <p lang="en">Model that ranks combinations of district, time slot and date by risk of crashes with injuries or deaths (2018–2024), using CRISP-DM, with per-district and per-time-slot evaluation and a dashboard.</p>
+          <dl><dt>stack</dt><dd>Python · scikit-learn · Random Forest</dd><dt>type</dt><dd>Machine Learning</dd></dl>
+          <span class="go">GitHub ↗</span>
+        </a>
+        <a class="proj" href="https://github.com/camilo20262/Evaluaci-n-RAG" target="_blank" rel="noopener">
+          <code>ai.rag_pdf_tutor</code>
           <h3><span lang="es">Tutor RAG sobre PDFs</span><span lang="en">RAG tutor over PDFs</span></h3>
-          <p lang="es">Pipeline RAG que responde preguntas sobre PDFs cargados por el usuario: chunking con solapamiento, embeddings con all-MiniLM-L6-v2, búsqueda en FAISS y respuestas guiadas con Gemini.</p>
-          <p lang="en">RAG pipeline that answers questions about user-uploaded PDFs: overlapping chunking, all-MiniLM-L6-v2 embeddings, FAISS retrieval and guided answers with Gemini.</p>
-          <p class="tags"><span>Python</span><span>Embeddings</span><span>FAISS</span><span>Gemini</span><span>Gradio</span></p>
-          <a class="link" href="https://github.com/camilo20262/Evaluaci-n-RAG" target="_blank" rel="noopener"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> →</a>
-        </article>
-        <article class="project card">
-          <p class="kicker mono">AI · Prompt engineering</p>
-          <h3><span lang="es">Asistente experto en bases de datos y SQL</span><span lang="en">Database &amp; SQL expert assistant</span></h3>
-          <p lang="es">Asistente con IA que enseña bases de datos y SQL con el método socrático: analiza consultas y guía con pistas en lugar de dar la respuesta, usando few-shot prompting y una base de conocimiento.</p>
-          <p lang="en">AI assistant that teaches databases and SQL with the Socratic method: it analyzes queries and guides with hints instead of giving the answer, using few-shot prompting and a knowledge base.</p>
-          <p class="tags"><span>Python</span><span>Gemini API</span><span>Few-shot</span><span>Streamlit</span></p>
-          <a class="link" href="https://github.com/camilo20262/Asistente-Experto-basado-en-RAG-y-Agentes" target="_blank" rel="noopener"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> →</a>
-        </article>
-        <article class="project card">
-          <p class="kicker mono">Search · NLP</p>
-          <h3><span lang="es">Motor de búsqueda con TF-IDF</span><span lang="en">TF-IDF search engine</span></h3>
-          <p lang="es">Motor de búsqueda en Python puro que ordena los artículos de un reglamento académico por relevancia frente a una consulta en lenguaje natural.</p>
-          <p lang="en">Pure-Python search engine that ranks the articles of an academic regulation by relevance to a natural-language query.</p>
-          <p class="tags"><span>Python</span><span>TF-IDF</span><span>NLP</span></p>
-          <a class="link" href="https://github.com/camilo20262/Construcci-n-de-un-Motor-de-B-squeda-de-Reglamento" target="_blank" rel="noopener"><span lang="es">Ver en GitHub</span><span lang="en">View on GitHub</span> →</a>
-        </article>
+          <p lang="es">Responde preguntas sobre PDFs: chunking con solapamiento, embeddings, búsqueda en FAISS y respuestas guiadas con Gemini.</p>
+          <p lang="en">Answers questions about PDFs: overlapping chunks, embeddings, FAISS retrieval and guided answers with Gemini.</p>
+          <dl><dt>stack</dt><dd>Embeddings · FAISS · Gemini</dd></dl>
+          <span class="go">GitHub ↗</span>
+        </a>
+        <a class="proj" href="https://github.com/camilo20262/Asistente-Experto-basado-en-RAG-y-Agentes" target="_blank" rel="noopener">
+          <code>ai.sql_tutor</code>
+          <h3><span lang="es">Asistente experto en SQL</span><span lang="en">SQL expert assistant</span></h3>
+          <p lang="es">Enseña bases de datos con el método socrático: analiza tus consultas y te guía con pistas en lugar de darte la respuesta.</p>
+          <p lang="en">Teaches databases the Socratic way: it reviews your queries and guides you with hints instead of handing you the answer.</p>
+          <dl><dt>stack</dt><dd>Python · Gemini · Few-shot</dd></dl>
+          <span class="go">GitHub ↗</span>
+        </a>
+        <a class="proj" href="https://github.com/camilo20262/Construcci-n-de-un-Motor-de-B-squeda-de-Reglamento" target="_blank" rel="noopener">
+          <code>nlp.tfidf_search</code>
+          <h3><span lang="es">Motor de búsqueda TF-IDF</span><span lang="en">TF-IDF search engine</span></h3>
+          <p lang="es">Ordena los artículos de un reglamento académico por relevancia frente a una pregunta en lenguaje natural, en Python puro.</p>
+          <p lang="en">Ranks the articles of an academic regulation by relevance to a natural-language question, in pure Python.</p>
+          <dl><dt>stack</dt><dd>Python · TF-IDF</dd></dl>
+          <span class="go">GitHub ↗</span>
+        </a>
       </div>
     </section>
 
-    <!-- HABILIDADES -->
-    <section class="section" id="habilidades">
-      <h2 class="section-title"><span lang="es">Habilidades</span><span lang="en">Skills</span></h2>
-      <p class="muted"><span lang="es">Agrupadas por la etapa del dato en la que las uso.</span><span lang="en">Grouped by the stage of the data lifecycle where I use them.</span></p>
-      <div class="skills">
-        <div class="skill card"><h3><span lang="es">Lenguajes</span><span lang="en">Languages</span></h3><p class="tags"><span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span></p></div>
-        <div class="skill card"><h3><span lang="es">Transformación</span><span lang="en">Transformation</span></h3><p class="tags"><span>Dataform (SQLX)</span><span>ETL / ELT</span><span lang="es">Modelado de datos</span><span lang="en">Data modeling</span></p></div>
-        <div class="skill card"><h3><span lang="es">Almacenamiento</span><span lang="en">Storage</span></h3><p class="tags"><span>BigQuery</span><span>PostgreSQL</span><span>MySQL</span><span>SQL Server</span><span>Oracle</span></p></div>
-        <div class="skill card"><h3><span lang="es">Calidad y operación</span><span lang="en">Quality &amp; ops</span></h3><p class="tags"><span lang="es">Validación de datos</span><span lang="en">Data validation</span><span>Assertions</span><span>Git</span><span>Jira · Scrum</span></p></div>
-        <div class="skill card"><h3><span lang="es">IA y LLM</span><span lang="en">AI &amp; LLMs</span></h3><p class="tags"><span lang="es">Agentes con LLM</span><span lang="en">LLM agents</span><span>RAG</span><span>Embeddings</span><span>LangChain</span><span>MCP</span><span>FastAPI</span></p></div>
-        <div class="skill card"><h3><span lang="es">Visualización</span><span lang="en">Visualization</span></h3><p class="tags"><span>Power BI (DAX)</span><span>Looker</span><span>Looker Studio</span><span>Tableau</span></p></div>
+    <!-- ============ STACK ============ -->
+    <section class="sec" id="stack">
+      <div class="sec-head">
+        <h2>Stack</h2>
+        <p><span lang="es">Lo que uso en cada etapa del dato.</span><span lang="en">What I use at each stage of the data lifecycle.</span></p>
       </div>
-    </section>
-
-    <!-- FORMACION -->
-    <section class="section" id="formacion">
-      <h2 class="section-title"><span lang="es">Formación</span><span lang="en">Education</span></h2>
-      <ul class="edu">
-        <li><span><strong><span lang="es">Ingeniería de Sistemas</span><span lang="en">Systems Engineering</span></strong>, Fundación Universitaria Konrad Lorenz</span><span class="mono"><span lang="es">Culminado dic 2026</span><span lang="en">Completed Dec 2026</span></span></li>
-        <li><span><strong>SQL Associate</strong>, DataCamp</span><span class="mono">2025</span></li>
-        <li><span><strong>LLMOps · LangChain · Embeddings · MCP · OpenAI API · Hugging Face</strong>, DataCamp</span><span class="mono">2026</span></li>
-      </ul>
-      <p class="muted"><span lang="es">Español nativo · Inglés B2.</span><span lang="en">Spanish (native) · English (B2).</span></p>
+      <ol class="flow">
+        <li><b><span lang="es">Ingesta</span><span lang="en">Ingest</span></b><span>Python · FastAPI · APIs · CSV</span></li>
+        <li><b><span lang="es">Transformación</span><span lang="en">Transform</span></b><span>Dataform (SQLX) · SQL · ETL/ELT</span></li>
+        <li><b><span lang="es">Almacén</span><span lang="en">Store</span></b><span>BigQuery · PostgreSQL · MySQL · SQL Server</span></li>
+        <li><b><span lang="es">Calidad</span><span lang="en">Quality</span></b><span>Assertions · <span lang="es">validación</span><span lang="en">validation</span> · Git</span></li>
+        <li><b>IA</b><span>LLM agents · RAG · Embeddings · LangChain · MCP</span></li>
+        <li><b><span lang="es">Consumo</span><span lang="en">Serve</span></b><span>Power BI (DAX) · Looker · Tableau</span></li>
+      </ol>
     </section>
   </main>
 
-  <!-- CONTACTO -->
-  <footer id="contacto" class="footer">
-    <h2><span lang="es">Hablemos</span><span lang="en">Let's talk</span></h2>
-    <p><span lang="es">Si tu equipo necesita datos confiables en la nube y herramientas de IA que la gente realmente use, escríbeme.</span><span lang="en">If your team needs reliable cloud data and AI tools people actually use, let's talk.</span></p>
-    <a class="mail" href="mailto:jholman.data@gmail.com">jholman.data@gmail.com</a>
-    <div class="footer-links">
-      <a class="cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener"><span lang="es">CV</span><span lang="en">Resume</span></a>
-      <a href="https://www.linkedin.com/in/jholman-diaz/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/camilo20262" target="_blank" rel="noopener">GitHub</a>
+  <!-- ============ CONTACTO ============ -->
+  <footer class="foot" id="contacto">
+    <div class="foot-in">
+      <h2><span lang="es">¿Tu equipo necesita datos en los que pueda confiar?</span><span lang="en">Does your team need data it can trust?</span></h2>
+      <a class="mail" href="mailto:jholman.data@gmail.com">jholman.data@gmail.com</a>
+      <div class="links">
+        <a class="cv-link" href="cv/Jholman_Diaz_Ingeniero_de_Datos_ES.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="https://www.linkedin.com/in/jholman-diaz/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/camilo20262" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="small">© <span id="year">2026</span> Jholman Diaz · Bogotá, Colombia</p>
     </div>
-    <p class="copy mono">© <span id="year">2026</span> Jholman Diaz</p>
   </footer>
 
   <script src="script.js"></script>
